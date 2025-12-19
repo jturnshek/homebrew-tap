@@ -11,7 +11,7 @@
 
 cask "jamcon" do
   version "1.0.0"
-  sha256 "REPLACE_WITH_ACTUAL_SHA256_FROM_RELEASE"
+  sha256 "4492b7be6f9c2c2a2ac41764af8384eda96debaf0d44e74787e2bd6a2a74ae94"
 
   url "https://github.com/jturnshek/JamCon/releases/download/v#{version}/JamCon-#{version}.dmg"
   name "JamCon"
