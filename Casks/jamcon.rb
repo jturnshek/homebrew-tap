@@ -1,3 +1,14 @@
+# Homebrew Cask formula for JamCon
+#
+# To use this formula:
+# 1. Create a new repo: github.com/YOUR_USERNAME/homebrew-tap
+# 2. Create directory: Casks/
+# 3. Copy this file to: Casks/jamcon.rb
+# 4. Update the sha256 with the actual value from the release
+# 5. Users can then install with:
+#    brew tap YOUR_USERNAME/tap
+#    brew install --cask jamcon
+
 cask "jamcon" do
   version "1.0.0"
   sha256 "REPLACE_WITH_ACTUAL_SHA256_FROM_RELEASE"
@@ -13,10 +24,12 @@ cask "jamcon" do
   end
 
   depends_on macos: ">= :sonoma"
+  depends_on arch: :arm64
 
   app "JamCon.app"
 
   postflight do
+    # Open Accessibility preferences so user can grant permission
     system "open", "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility"
   end
 
